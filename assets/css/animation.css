@@ -1,0 +1,329 @@
+/*=========================================
+        GLOBAL TRANSITIONS
+=========================================*/
+
+*{
+    transition:
+        background-color .35s ease,
+        color .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease,
+        transform .35s ease;
+}
+
+/*=========================================
+        FADE IN
+=========================================*/
+
+.fade-up{
+    animation:fadeUp .8s ease forwards;
+}
+
+.fade-down{
+    animation:fadeDown .8s ease forwards;
+}
+
+.fade-left{
+    animation:fadeLeft .8s ease forwards;
+}
+
+.fade-right{
+    animation:fadeRight .8s ease forwards;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes fadeRight{
+    from{
+        opacity:0;
+        transform:translateX(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/*=========================================
+        FLOATING
+=========================================*/
+
+.floating{
+    animation:floating 4s ease-in-out infinite;
+}
+
+@keyframes floating{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/*=========================================
+        GLOW
+=========================================*/
+
+.glow{
+    animation:glow 2.5s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 15px rgba(0,229,255,.3);
+    }
+    to{
+        box-shadow:
+            0 0 35px rgba(0,229,255,.7),
+            0 0 60px rgba(0,229,255,.25);
+    }
+}
+
+/*=========================================
+        BUTTON HOVER
+=========================================*/
+
+.primary-btn:hover,
+.secondary-btn:hover{
+    transform:translateY(-6px) scale(1.03);
+}
+
+.primary-btn:active,
+.secondary-btn:active{
+    transform:scale(.96);
+}
+
+/*=========================================
+        CARD HOVER
+=========================================*/
+
+.skill-card:hover,
+.service-card:hover,
+.project-card:hover,
+.certificate-card:hover,
+.stat-card:hover,
+.timeline-content:hover{
+    transform:translateY(-10px);
+}
+
+/*=========================================
+        IMAGE HOVER
+=========================================*/
+
+.hero-image img:hover{
+    transform:scale(1.05);
+}
+
+.about-image img:hover{
+    transform:scale(1.04);
+}
+
+.project-image img{
+    transition:transform .5s ease;
+}
+
+.project-card:hover .project-image img{
+    transform:scale(1.08);
+}
+
+/*=========================================
+        SOCIAL ICONS
+=========================================*/
+
+.hero-social a:hover,
+.footer-social a:hover{
+    transform:translateY(-8px) rotate(360deg);
+}
+
+/*=========================================
+        NAVBAR LINKS
+=========================================*/
+
+.nav-links a{
+    position:relative;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:var(--primary);
+    transition:.35s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+    width:100%;
+}
+
+/*=========================================
+        SCROLL INDICATOR
+=========================================*/
+
+.scroll-indicator{
+    animation:scrollBounce 2s infinite;
+}
+
+@keyframes scrollBounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(10px);
+    }
+}
+
+/*=========================================
+        PRELOADER
+=========================================*/
+
+.preloader.hide{
+    opacity:0;
+    visibility:hidden;
+    transition:.6s;
+}
+
+/*=========================================
+        ROTATE
+=========================================*/
+
+.rotate{
+    animation:rotate360 10s linear infinite;
+}
+
+@keyframes rotate360{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/*=========================================
+        PULSE
+=========================================*/
+
+.pulse{
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.06);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/*=========================================
+        SHIMMER EFFECT
+=========================================*/
+
+.shimmer{
+    position:relative;
+    overflow:hidden;
+}
+
+.shimmer::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:60%;
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+    transform:skewX(-25deg);
+}
+
+.shimmer:hover::before{
+    animation:shimmer 1.2s;
+}
+
+@keyframes shimmer{
+    to{
+        left:160%;
+    }
+}
+
+/*=========================================
+        ZOOM IN
+=========================================*/
+
+.zoom-in{
+    animation:zoomIn .8s ease forwards;
+}
+
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/*=========================================
+        SPIN ICON
+=========================================*/
+
+.spin-hover:hover i{
+    transform:rotate(360deg);
+}
+
+/*=========================================
+        SCROLLBAR SMOOTH
+=========================================*/
+
+html{
+    scroll-behavior:smooth;
+}

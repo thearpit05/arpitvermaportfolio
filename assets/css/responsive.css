@@ -1,0 +1,488 @@
+/*=========================================
+        LARGE DEVICES
+=========================================*/
+
+@media (max-width:1200px){
+
+.container{
+
+    max-width:960px;
+
+}
+
+.hero-content h1{
+
+    font-size:60px;
+
+}
+
+.hero-image img{
+
+    width:360px;
+
+}
+
+.image-circle{
+
+    width:360px;
+    height:360px;
+
+}
+
+}
+
+/*=========================================
+        TABLET DEVICES
+=========================================*/
+
+@media (max-width:992px){
+
+.section-padding{
+
+    padding:90px 0;
+
+}
+
+.navbar{
+
+    padding:15px 0;
+
+}
+
+.navbar-toggler{
+
+    display:block;
+
+    border:none;
+
+    background:none;
+
+    color:var(--text);
+
+    font-size:28px;
+
+}
+
+.navbar-menu{
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:100%;
+
+    background:var(--bg);
+
+    flex-direction:column;
+
+    padding:25px;
+
+    display:none;
+
+    border-top:1px solid var(--border);
+
+}
+
+.navbar-menu.active{
+
+    display:flex;
+
+}
+
+.navbar-menu ul{
+
+    flex-direction:column;
+
+    width:100%;
+
+    gap:20px;
+
+}
+
+.hero{
+
+    text-align:center;
+
+    padding-top:130px;
+
+}
+
+.hero-content{
+
+    margin-bottom:60px;
+
+}
+
+.hero-content h1{
+
+    font-size:52px;
+
+}
+
+.hero-desc{
+
+    margin:auto auto 30px;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.hero-social{
+
+    justify-content:center;
+
+}
+
+.hero-image img{
+
+    width:320px;
+
+}
+
+.image-circle{
+
+    width:320px;
+
+    height:320px;
+
+}
+
+.about-image{
+
+    margin-bottom:50px;
+
+}
+
+.about-content{
+
+    text-align:center;
+
+}
+
+.about-info{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.skills-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.timeline{
+
+    padding-left:30px;
+
+}
+
+.timeline::before{
+
+    left:15px;
+
+}
+
+.timeline-icon{
+
+    left:-28px;
+
+    width:48px;
+
+    height:48px;
+
+}
+
+.contact-info{
+
+    margin-bottom:50px;
+
+}
+
+.footer-social{
+
+    flex-wrap:wrap;
+
+}
+
+}
+
+/*=========================================
+        MOBILE DEVICES
+=========================================*/
+
+@media (max-width:768px){
+
+.section-title h2{
+
+    font-size:34px;
+
+}
+
+.hero{
+
+    min-height:auto;
+
+}
+
+.hero-content h1{
+
+    font-size:42px;
+
+}
+
+.hero-content h3{
+
+    font-size:24px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.primary-btn,
+
+.secondary-btn{
+
+    width:220px;
+
+    text-align:center;
+
+}
+
+.hero-image img{
+
+    width:260px;
+
+}
+
+.image-circle{
+
+    width:260px;
+
+    height:260px;
+
+}
+
+.about-info{
+
+    grid-template-columns:1fr;
+
+}
+
+.skills-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.project-content h3{
+
+    font-size:24px;
+
+}
+
+.timeline{
+
+    padding-left:22px;
+
+}
+
+.timeline::before{
+
+    left:10px;
+
+}
+
+.timeline-icon{
+
+    width:42px;
+
+    height:42px;
+
+    left:-20px;
+
+    font-size:18px;
+
+}
+
+.timeline-content{
+
+    padding:22px;
+
+}
+
+.contact-form{
+
+    padding:25px;
+
+}
+
+.footer h2{
+
+    font-size:28px;
+
+}
+
+}
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media (max-width:576px){
+
+.container{
+
+    padding:0 18px;
+
+}
+
+.hero-content h1{
+
+    font-size:34px;
+
+}
+
+.hero-tag{
+
+    font-size:16px;
+
+}
+
+.hero-desc{
+
+    font-size:15px;
+
+}
+
+.hero-image img{
+
+    width:220px;
+
+}
+
+.image-circle{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+.service-card,
+
+.project-card,
+
+.certificate-card,
+
+.stat-card{
+
+    padding:25px;
+
+}
+
+.contact-item{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    align-items:center;
+
+}
+
+.contact-item i{
+
+    margin-bottom:10px;
+
+}
+
+.footer{
+
+    padding:60px 0 25px;
+
+}
+
+.footer-social a{
+
+    width:46px;
+
+    height:46px;
+
+}
+
+#backToTop{
+
+    right:20px;
+
+    bottom:20px;
+
+    width:48px;
+
+    height:48px;
+
+}
+
+}
+
+/*=========================================
+        EXTRA SMALL DEVICES
+=========================================*/
+
+@media (max-width:400px){
+
+.hero-content h1{
+
+    font-size:30px;
+
+}
+
+.hero-content h3{
+
+    font-size:20px;
+
+}
+
+.section-title h2{
+
+    font-size:28px;
+
+}
+
+.primary-btn,
+
+.secondary-btn{
+
+    width:100%;
+
+}
+
+.hero-image img{
+
+    width:190px;
+
+}
+
+.image-circle{
+
+    width:190px;
+
+    height:190px;
+
+}
+
+}
